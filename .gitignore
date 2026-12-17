@@ -1,0 +1,10 @@
+venv/
+.venv/
+.env
+__pycache__/
+*.py[cod]
+memora.db
+*.sqlite3
+dataset/Reviews.csv
+data/*.csv
+.streamlit/secrets.toml
